@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Responsive Portfolio </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+
+<style>
+.portfolio-item {
+    margin-bottom: 30px;
+}
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+}
+
+body {
+    background: rgba(0, 0, 0, 0.6) url("https://t4.ftcdn.net/jpg/03/95/37/19/360_F_395371923_x2IUqSOYDCQeBCx3auKcK3EbyzNjhlNV.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: limegreen;
+}
+.profile-pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 4px solid limegreen;
+    margin-bottom: 20px;
+}
+
+#portfolioSection, #contactSection {
+    display: none;
+}
+#homeSection {
+    display: block;
+}
+
+#homeSection h3 {
+    font-size: 2em; 
+    font-weight: bold;
+}
+
+#homeSection p {
+    font-size: 1.3em; 
+}
+</style>
+
+<body>
+
+<nav class="navbar navbar-default">
+<div class="container-fluid">
+<div class="navbar-header">
+    <a class="navbar-brand" href="#">Mulle Portfolio</a>
+</div>
+<ul class="nav navbar-nav">
+    <li class="active"><a href="#" id="homeTab">Home</a></li>
+    <li><a href="#" id="portfolioTab">Portfolio</a></li>
+    <li><a href="#" id="contactTab">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- Home Section -->
+<div class="container text-center" id="homeSection">
+    <img src="https://i.scdn.co/image/ab67616d00001e02425a2e4ead7b007db8306e09" alt="Profile Photo" class="profile-pic">
+    <h3>Lian Ji G. Mulle</h3>
+    <p>Age: 20</p>
+    <p>Hobbies: Gaming, cooking, net surfing</p>
+</div>
+
+
+<!-- Portfolio Section -->
+ <!-- Project 1 -->
+<div class="container" id="portfolioSection">
+<h3>MY PROJECTS</h3>
+<div class="row">
+<div class="col-sm-4 portfolio-item">
+    <img src="https://us.v-cdn.net/6029997/uploads/EPQENP9LX08H/predator-wallpaper-02-3840x2400-copy-282-29.jpg" alt="Project 1">
+    <h4>Streamer Rush</h4>
+    <p>The first clicker game created by me.</p>
+    <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#project1Modal">Learn More</button>
+</div>
+
+<!-- Project 2 -->
+<div class="col-sm-4 portfolio-item">
+    <img src="https://us.v-cdn.net/6029997/uploads/EPQENP9LX08H/predator-wallpaper-02-3840x2400-copy-282-29.jpg" alt="Project 2">
+    <h4>Cleaner Rush</h4>
+    <p>A 2d platformer game joint created by three people for a project.</p>
+    <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#project2Modal">Learn More</button>
+</div>
+
+<!-- Project 3 -->
+<div class="col-sm-4 portfolio-item">
+    <img src="https://us.v-cdn.net/6029997/uploads/EPQENP9LX08H/predator-wallpaper-02-3840x2400-copy-282-29.jpg" alt="Project 3">
+    <h4>One Way Trip Down</h4>
+    <p>A short horror text story game created in twine.</p>
+    <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#project3Modal">Learn More</button>
+</div>
+</div>
+</div>
+
+<!-- Contact Section -->
+<div class="container contact-section" id="contactSection" style="display:none;">
+<h3>Contact Me</h3>
+<form id="contactForm">
+    <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+    </div>
+    <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+    </div>
+    <div class="form-group">
+        <label for="message">Message:</label>
+        <textarea class="form-control" id="message" rows="5" placeholder="Enter your message" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-success">Send Message</button>
+</form>
+</div>
+
+<!-- Modals Section -->
+<!-- Modal 1 -->
+<div class="modal fade" id="project1Modal" role="dialog">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h4 class="modal-title">Streamer Rush Details</h4>
+</div>
+<div class="modal-body">
+<p>The first clicker game created in unity using free assests. Inspired by the steam game needy streamer. Its a clicker game about helping a streamer gain higher number of followers in which you will use to buy better equipment to gain more faster.</p>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="project2Modal" role="dialog">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h4 class="modal-title">Cleaner Rush Details</h4>
+</div>
+<div class="modal-body">
+<p>A 2D platformer game made in unity by a group of three students for their project. The game is about a College student that got shrunk and entered a miniature world in her bathroom after cleaning it. It is filled with insects and moving sludge that she needs to defeat in order to reach the portal and wake up.</p>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="project3Modal" role="dialog">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h4 class="modal-title">Project Three Details</h4>
+</div>
+<div class="modal-body">
+<p>A simple text horror story made in twine about entering and exploring a small cave after getting stranded by the rain while climbing the mountain.</p>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+document.getElementById("portfolioTab").addEventListener("click", function() {
+    document.getElementById("homeSection").style.display = "none";
+    document.getElementById("portfolioSection").style.display = "block";
+    document.getElementById("contactSection").style.display = "none";
+});
+document.getElementById("contactTab").addEventListener("click", function() {
+    document.getElementById("homeSection").style.display = "none";
+    document.getElementById("portfolioSection").style.display = "none";
+    document.getElementById("contactSection").style.display = "block";
+});
+document.getElementById("homeTab").addEventListener("click", function() {
+    document.getElementById("homeSection").style.display = "block";
+    document.getElementById("portfolioSection").style.display = "none";
+    document.getElementById("contactSection").style.display = "none";
+});
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Thank you for your message! A reply will be sent to your email soon!");
+    this.reset();
+});
+</script>
+
+</body>
+</html>
